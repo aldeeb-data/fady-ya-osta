@@ -1,0 +1,20 @@
+{
+  "name": "فاضي يا أسطى؟ ٢ — ديب جيمز",
+  "short_name": "فاضي يا أسطى؟ ٢",
+  "description": "لعبة توك توك مصرية ثلاثية الأبعاد من ديب جيمز: وصّل الزباين، اركب مع السواق اللي تختاره، ولف في شوارع بلدنا",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "/fady-ya-osta/v2/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#12100c",
+  "theme_color": "#12100c",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
