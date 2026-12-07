@@ -1228,5 +1228,6 @@ q('bPl').onclick=()=>{render();q('plBox').style.display='flex';};q('plClose').on
 q('plAdd').onclick=()=>{const n=q('plName').value.trim();if(!n){q('plName').focus();return;}const P=load();const c=P.list.find(x=>x.id===P.cur);if(c&&!c.name){c.name=n;}else{const id='p'+Date.now();P.list.push({id,name:n});P.cur=id;}localStorage.setItem('fady_profiles',JSON.stringify(P));location.reload();};
 render();const P=load();const c=P&&(P.list.find(x=>x.id===P.cur)||P.list[0]);if(c&&!c.name){const iv=setInterval(()=>{if(document.getElementById('splash'))return;clearInterval(iv);render();q('plBox').style.display='flex';q('plName').placeholder='اكتب اسمك علشان نحفظ فلوسك ومراحلك';},800);}
 })();</script>
+<script src="/deeb-share.js" defer data-game="فاضي يا أسطى؟" data-show="#sMenu" data-url="https://aldeebdata.com/fady-ya-osta/"></script>
 </body>
 </html>
